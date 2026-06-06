@@ -1,0 +1,6 @@
+{
+  "name": "Elysium iOS Launcher",
+  "description": "A high-performance iOS clone launcher with real-time blur and custom spring physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
